@@ -602,30 +602,9 @@ export async function createStudent(
   const email = input.email?.trim() || `${username}@greenhope.edu`;
 
   if (isSupabaseConfigured && supabase) {
-    const { data, error } = await supabase
-      .from('profiles')
-      .insert({
-        id: crypto.randomUUID(),
-        username,
-        email,
-        full_name: fullName,
-        student_id: studentId,
-        department,
-        role: 'student',
-        has_voted: false,
-      })
-      .select()
-      .single();
-    if (error) throw new Error(error.message);
-
-    await supabase.from('audit_logs').insert({
-      actor_id: actor.id,
-      actor_name: actor.full_name,
-      action: 'ADD_STUDENT',
-      details: { student_name: fullName, student_id: studentId, department },
-    });
-
-    return data as Profile;
+    throw new Error(
+      'In live Supabase mode, create the student account in Supabase Dashboard → Authentication → Users first, then run the profile sync SQL so profiles.id links to auth.users(id).'
+    );
   }
 
   const db = await loadLocalDb();
@@ -818,7 +797,9 @@ async function resolveCandidatePhoto(
     }
 
     if (isSupabaseConfigured && supabase) {
-      const ext = file.name.split('.').pop()?.toLowerCase() ?? 'jpg';
+      const rawExt = file.name.split('.').pop()?.toLowerCase() ?? '';
+      const allowedExts = new Set(['jpg', 'jpeg', 'png', 'webp']);
+      const ext = allowedExts.has(rawExt) ? rawExt : 'jpg';
       const safePath = `candidate-${Date.now()}-${Math.random().toString(36).slice(2, 8)}.${ext}`;
       const { error: uploadError } = await supabase.storage
         .from('candidate-photos')
