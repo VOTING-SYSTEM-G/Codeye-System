@@ -53,7 +53,7 @@ export function AdminDashboardPage() {
     for (const group of positionResults) {
       for (const item of group.candidates) {
         rows.push([
-          election?.title ?? 'Codeeye Election',
+          election?.title ?? 'Green Hope University Election',
           election?.status ?? 'active',
           group.position.title,
           item.candidate.full_name,
@@ -64,7 +64,7 @@ export function AdminDashboardPage() {
       }
     }
     downloadCsvFile(
-      `codeeye-election-backup-${new Date().toISOString().slice(0, 10)}.csv`,
+      `green-hope-university-election-backup-${new Date().toISOString().slice(0, 10)}.csv`,
       ['Election', 'Status', 'Position', 'Candidate', 'Faculty', 'Votes', 'Share'],
       rows
     );
@@ -77,7 +77,7 @@ export function AdminDashboardPage() {
         <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
           <div>
             <p className="text-xs font-medium text-slate-500 dark:text-slate-400">
-              {election?.title ?? 'Greenhope University Election'}
+              {election?.title ?? 'GREEN HOPE UNIVERSITY Election'}
               <span aria-hidden="true"> · </span>
               <span className="capitalize">{election?.status ?? 'active'}</span>
             </p>
@@ -98,7 +98,7 @@ export function AdminDashboardPage() {
             <button
               type="button"
               onClick={handleExportBackup}
-              className="inline-flex cursor-pointer items-center gap-2 rounded-lg bg-[#1E3A8A] px-4 py-2 text-sm font-semibold text-white whitespace-nowrap transition-colors hover:bg-[#162b69] dark:bg-blue-700 dark:hover:bg-blue-600"
+              className="inline-flex cursor-pointer items-center gap-2 rounded-lg bg-[#0B6B2E] px-4 py-2 text-sm font-semibold text-white whitespace-nowrap transition-colors hover:bg-[#085022] dark:bg-emerald-700 dark:hover:bg-emerald-600"
             >
               <Download className="h-4 w-4 shrink-0" aria-hidden="true" />
               <span>Export CSV Backup</span>
@@ -139,7 +139,7 @@ export function AdminDashboardPage() {
             <p className="text-xs font-medium text-slate-500 dark:text-slate-400">
               Voter Turnout
             </p>
-            <p className="mt-2 font-mono text-3xl font-semibold tracking-tight text-[#1E3A8A] tabular-nums dark:text-blue-400">
+            <p className="mt-2 font-mono text-3xl font-semibold tracking-tight text-[#1D4ED8] tabular-nums dark:text-blue-400">
               {loading ? '—' : `${stats.turnoutPercentage.toFixed(1)}%`}
             </p>
           </div>
@@ -218,7 +218,7 @@ export function AdminDashboardPage() {
                               <div className="h-2.5 w-full overflow-hidden rounded-full bg-slate-100 dark:bg-slate-800">
                                 <div
                                   className={`h-full rounded-full transition-all duration-300 ${
-                                    isLeader ? 'bg-[#10B981]' : 'bg-[#1E3A8A] dark:bg-blue-500'
+                                    isLeader ? 'bg-[#0B6B2E] dark:bg-emerald-500' : 'bg-[#1D4ED8] dark:bg-blue-500'
                                   }`}
                                   style={{ width: `${Math.max(entry.percentage, entry.votes > 0 ? 4 : 0)}%` }}
                                 />
@@ -239,24 +239,24 @@ export function AdminDashboardPage() {
         <section className="grid gap-4 border-t border-slate-200 pt-6 sm:grid-cols-3 dark:border-slate-800">
           <Link
             to="/admin/students"
-            className="group flex items-center justify-between rounded-xl border border-slate-200 bg-white px-5 py-4 text-sm font-semibold text-slate-900 transition-colors hover:border-[#1E3A8A]/40 dark:border-slate-800 dark:bg-slate-900 dark:text-white dark:hover:border-blue-500/40"
+            className="group flex items-center justify-between rounded-xl border border-slate-200 bg-white px-5 py-4 text-sm font-semibold text-slate-900 transition-colors hover:border-[#0B6B2E]/40 dark:border-slate-800 dark:bg-slate-900 dark:text-white dark:hover:border-emerald-500/40"
           >
             <span>Manage Student Registry</span>
-            <ArrowRight className="h-4 w-4 text-slate-400 transition-transform group-hover:translate-x-0.5 group-hover:text-[#1E3A8A] dark:group-hover:text-blue-400" />
+            <ArrowRight className="h-4 w-4 text-slate-400 transition-transform group-hover:translate-x-0.5 group-hover:text-[#0B6B2E] dark:group-hover:text-emerald-400" />
           </Link>
           <Link
             to="/admin/candidates"
-            className="group flex items-center justify-between rounded-xl border border-slate-200 bg-white px-5 py-4 text-sm font-semibold text-slate-900 transition-colors hover:border-[#1E3A8A]/40 dark:border-slate-800 dark:bg-slate-900 dark:text-white dark:hover:border-blue-500/40"
+            className="group flex items-center justify-between rounded-xl border border-slate-200 bg-white px-5 py-4 text-sm font-semibold text-slate-900 transition-colors hover:border-[#0B6B2E]/40 dark:border-slate-800 dark:bg-slate-900 dark:text-white dark:hover:border-emerald-500/40"
           >
             <span>Manage Candidates &amp; Photos</span>
-            <ArrowRight className="h-4 w-4 text-slate-400 transition-transform group-hover:translate-x-0.5 group-hover:text-[#1E3A8A] dark:group-hover:text-blue-400" />
+            <ArrowRight className="h-4 w-4 text-slate-400 transition-transform group-hover:translate-x-0.5 group-hover:text-[#0B6B2E] dark:group-hover:text-emerald-400" />
           </Link>
           <Link
             to="/admin/votes"
-            className="group flex items-center justify-between rounded-xl border border-slate-200 bg-white px-5 py-4 text-sm font-semibold text-slate-900 transition-colors hover:border-[#1E3A8A]/40 dark:border-slate-800 dark:bg-slate-900 dark:text-white dark:hover:border-blue-500/40"
+            className="group flex items-center justify-between rounded-xl border border-slate-200 bg-white px-5 py-4 text-sm font-semibold text-slate-900 transition-colors hover:border-[#0B6B2E]/40 dark:border-slate-800 dark:bg-slate-900 dark:text-white dark:hover:border-emerald-500/40"
           >
             <span>Election Status &amp; Audit Logs</span>
-            <ArrowRight className="h-4 w-4 text-slate-400 transition-transform group-hover:translate-x-0.5 group-hover:text-[#1E3A8A] dark:group-hover:text-blue-400" />
+            <ArrowRight className="h-4 w-4 text-slate-400 transition-transform group-hover:translate-x-0.5 group-hover:text-[#0B6B2E] dark:group-hover:text-emerald-400" />
           </Link>
         </section>
       </div>

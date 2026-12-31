@@ -25,7 +25,7 @@ import {
 } from './authWhitelist';
 import { isSupabaseConfigured, supabase } from './supabase';
 
-const STORE_KEY = 'codeeye_greenhope_db_v1';
+const STORE_KEY = 'ghu_voting_db_v1';
 
 interface LocalDatabaseState {
   profiles: Profile[];

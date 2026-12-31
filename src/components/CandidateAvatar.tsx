@@ -50,7 +50,7 @@ export function CandidateAvatar({
   return (
     <div
       aria-label={`Portrait placeholder for ${name}`}
-      className={`flex items-center justify-center bg-[#1E3A8A] font-semibold tracking-wide text-white dark:bg-blue-900 ${SIZE_CLASSES[size]} ${className}`}
+      className={`flex items-center justify-center bg-[#0B6B2E] font-semibold tracking-wide text-white dark:bg-emerald-900 ${SIZE_CLASSES[size]} ${className}`}
     >
       {getInitials(name)}
     </div>

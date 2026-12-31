@@ -164,7 +164,7 @@ export function StudentCandidatesPage() {
                             <button
                               type="button"
                               onClick={() => setActiveCandidate(candidate)}
-                              className="mt-5 inline-flex cursor-pointer items-center justify-center gap-2 rounded-lg border border-slate-200 bg-slate-50 px-4 py-2 text-sm font-medium text-[#1E3A8A] transition-colors hover:border-[#1E3A8A]/30 hover:bg-[#1E3A8A]/5 dark:border-slate-700 dark:bg-slate-800 dark:text-blue-300 dark:hover:bg-slate-700"
+                              className="mt-5 inline-flex cursor-pointer items-center justify-center gap-2 rounded-lg border border-slate-200 bg-slate-50 px-4 py-2 text-sm font-medium text-[#0B6B2E] transition-colors hover:border-[#0B6B2E]/30 hover:bg-[#0B6B2E]/5 dark:border-slate-700 dark:bg-slate-800 dark:text-emerald-300 dark:hover:bg-slate-700"
                             >
                               <FileText className="h-4 w-4 shrink-0" aria-hidden="true" />
                               <span>Read Manifesto</span>
@@ -237,7 +237,7 @@ export function StudentCandidatesPage() {
               <button
                 type="button"
                 onClick={() => setActiveCandidate(null)}
-                className="cursor-pointer rounded-lg bg-[#1E3A8A] px-4 py-2 text-sm font-medium text-white hover:bg-[#162b69] dark:bg-blue-700 dark:hover:bg-blue-600"
+                className="cursor-pointer rounded-lg bg-[#0B6B2E] px-4 py-2 text-sm font-medium text-white hover:bg-[#085022] dark:bg-emerald-700 dark:hover:bg-emerald-600"
               >
                 Close
               </button>

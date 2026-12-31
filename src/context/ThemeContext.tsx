@@ -6,7 +6,7 @@ interface ThemeContextValue {
   toggleTheme: () => void;
 }
 
-const THEME_STORAGE_KEY = 'codeeye_theme_mode';
+const THEME_STORAGE_KEY = 'ghu_theme_mode';
 
 const ThemeContext = createContext<ThemeContextValue | undefined>(undefined);
 

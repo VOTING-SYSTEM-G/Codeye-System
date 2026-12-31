@@ -6,10 +6,18 @@
   --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
   --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
 
-  --color-navy-900: #162b69;
-  --color-navy-800: #1e3a8a;
-  --color-navy-700: #2548ad;
-  --color-navy-50: #eff4ff;
+  /* Green Hope University Brand Palette (derived from official GHU crest) */
+  --color-ghu-forest: #0c4f24;
+  --color-ghu-green: #0b6b2e;
+  --color-ghu-green-hover: #085022;
+  --color-ghu-green-light: #e8f5ec;
+
+  --color-ghu-blue: #1d4ed8;
+  --color-ghu-blue-dark: #1e40af;
+  --color-ghu-blue-light: #eff6ff;
+
+  --color-ghu-gold: #c9a145;
+  --color-ghu-gold-light: #fbf6e9;
 
   --color-emerald-600: #059669;
   --color-emerald-500: #10b981;

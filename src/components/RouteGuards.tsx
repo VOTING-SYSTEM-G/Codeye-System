@@ -10,7 +10,7 @@ function LoadingScreen() {
   return (
     <div className="flex min-h-screen items-center justify-center bg-slate-50 dark:bg-slate-950">
       <div className="flex items-center gap-3 text-sm font-medium text-slate-600 dark:text-slate-300">
-        <span className="h-4 w-4 animate-spin rounded-full border-2 border-[#1E3A8A] border-t-transparent dark:border-blue-400" />
+        <span className="h-4 w-4 animate-spin rounded-full border-2 border-[#0B6B2E] border-t-transparent dark:border-emerald-400" />
         <span>Verifying session</span>
       </div>
     </div>

@@ -127,7 +127,7 @@ export function StudentVotePage() {
               Your vote has been recorded
             </h2>
             <p className="mx-auto mt-2 max-w-md text-sm leading-relaxed text-slate-600 dark:text-slate-400">
-              Thank you for voting in the Greenhope University election. To protect ballot secrecy, your individual candidate choices are never displayed or linked to your student account.
+              Thank you for voting in the Green Hope University election. To protect ballot secrecy, your individual candidate choices are never displayed or linked to your student account.
             </p>
 
             <div className="mx-auto mt-6 max-w-md divide-y divide-slate-200 rounded-lg border border-slate-200 bg-slate-50 text-left text-sm dark:divide-slate-800 dark:border-slate-800 dark:bg-slate-950/60">
@@ -152,7 +152,7 @@ export function StudentVotePage() {
               {receipt?.receipt_code && (
                 <div className="flex items-center justify-between px-4 py-3">
                   <span className="text-slate-500 dark:text-slate-400">Confirmation Code</span>
-                  <span className="font-mono font-semibold text-[#1E3A8A] tabular-nums dark:text-blue-400">
+                  <span className="font-mono font-semibold text-[#1D4ED8] tabular-nums dark:text-blue-400">
                     {receipt.receipt_code}
                   </span>
                 </div>
@@ -217,9 +217,9 @@ export function StudentVotePage() {
                           type="button"
                           onClick={() => handleSelect(position.id, candidate.id)}
                           aria-pressed={isSelected}
-                          className={`flex cursor-pointer items-center gap-4 rounded-xl border p-4 text-left transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1E3A8A] ${
+                          className={`flex cursor-pointer items-center gap-4 rounded-xl border p-4 text-left transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0B6B2E] ${
                             isSelected
-                              ? 'border-[#10B981] bg-emerald-50/70 dark:border-emerald-500 dark:bg-emerald-950/30'
+                              ? 'border-[#0B6B2E] bg-emerald-50/70 dark:border-emerald-500 dark:bg-emerald-950/30'
                               : 'border-slate-200 bg-white hover:border-slate-300 hover:bg-slate-50 dark:border-slate-800 dark:bg-slate-950/40 dark:hover:border-slate-700'
                           }`}
                         >
@@ -264,7 +264,7 @@ export function StudentVotePage() {
                 type="button"
                 disabled={!allPositionsSelected}
                 onClick={() => setConfirmOpen(true)}
-                className="cursor-pointer rounded-lg bg-[#1E3A8A] px-6 py-3 text-sm font-semibold text-white whitespace-nowrap transition-colors hover:bg-[#162b69] disabled:cursor-not-allowed disabled:opacity-50 dark:bg-blue-700 dark:hover:bg-blue-600"
+                className="cursor-pointer rounded-lg bg-[#0B6B2E] px-6 py-3 text-sm font-semibold text-white whitespace-nowrap transition-colors hover:bg-[#085022] disabled:cursor-not-allowed disabled:opacity-50 dark:bg-emerald-700 dark:hover:bg-emerald-600"
               >
                 Review &amp; Submit Ballot
               </button>

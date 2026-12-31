@@ -156,7 +156,7 @@ export function AdminStudentsPage() {
 
   const handleExportCsv = () => {
     downloadCsvFile(
-      `codeeye-students-${new Date().toISOString().slice(0, 10)}.csv`,
+      `green-hope-university-students-${new Date().toISOString().slice(0, 10)}.csv`,
       ['Full Name', 'Student ID', 'Email', 'Department', 'Voting Status', 'Voted At'],
       filteredStudents.map((s) => [
         s.full_name,
@@ -193,7 +193,7 @@ export function AdminStudentsPage() {
             <button
               type="button"
               onClick={openCreateModal}
-              className="inline-flex cursor-pointer items-center gap-2 rounded-lg bg-[#1E3A8A] px-4 py-2 text-sm font-semibold text-white whitespace-nowrap hover:bg-[#162b69] dark:bg-blue-700 dark:hover:bg-blue-600"
+              className="inline-flex cursor-pointer items-center gap-2 rounded-lg bg-[#0B6B2E] px-4 py-2 text-sm font-semibold text-white whitespace-nowrap hover:bg-[#085022] dark:bg-emerald-700 dark:hover:bg-emerald-600"
             >
               <Plus className="h-4 w-4 shrink-0" aria-hidden="true" />
               <span>Add Student</span>
@@ -226,7 +226,7 @@ export function AdminStudentsPage() {
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
               placeholder="Search name, ID, or department"
-              className="h-10 w-full rounded-lg border border-slate-300 bg-white pr-3 pl-9 text-sm text-slate-900 placeholder:text-slate-400 focus:border-[#1E3A8A] focus:outline-none dark:border-slate-700 dark:bg-slate-900 dark:text-white"
+              className="h-10 w-full rounded-lg border border-slate-300 bg-white pr-3 pl-9 text-sm text-slate-900 placeholder:text-slate-400 focus:border-[#0B6B2E] focus:outline-none dark:border-slate-700 dark:bg-slate-900 dark:text-white"
             />
           </div>
 
@@ -390,7 +390,7 @@ export function AdminStudentsPage() {
                   required
                   value={formName}
                   onChange={(e) => setFormName(e.target.value)}
-                  className="h-10 w-full rounded-lg border border-slate-300 bg-white px-3 text-sm text-slate-900 focus:border-[#1E3A8A] focus:outline-none dark:border-slate-700 dark:bg-slate-950 dark:text-white"
+                  className="h-10 w-full rounded-lg border border-slate-300 bg-white px-3 text-sm text-slate-900 focus:border-[#0B6B2E] focus:outline-none dark:border-slate-700 dark:bg-slate-950 dark:text-white"
                 />
               </div>
               <div>
@@ -403,7 +403,7 @@ export function AdminStudentsPage() {
                   placeholder="GH-2026-099"
                   value={formStudentId}
                   onChange={(e) => setFormStudentId(e.target.value)}
-                  className="h-10 w-full rounded-lg border border-slate-300 bg-white px-3 font-mono text-sm text-slate-900 focus:border-[#1E3A8A] focus:outline-none dark:border-slate-700 dark:bg-slate-950 dark:text-white"
+                  className="h-10 w-full rounded-lg border border-slate-300 bg-white px-3 font-mono text-sm text-slate-900 focus:border-[#0B6B2E] focus:outline-none dark:border-slate-700 dark:bg-slate-950 dark:text-white"
                 />
               </div>
               <div>
@@ -416,7 +416,7 @@ export function AdminStudentsPage() {
                   placeholder="Computer Science & IT"
                   value={formDepartment}
                   onChange={(e) => setFormDepartment(e.target.value)}
-                  className="h-10 w-full rounded-lg border border-slate-300 bg-white px-3 text-sm text-slate-900 focus:border-[#1E3A8A] focus:outline-none dark:border-slate-700 dark:bg-slate-950 dark:text-white"
+                  className="h-10 w-full rounded-lg border border-slate-300 bg-white px-3 text-sm text-slate-900 focus:border-[#0B6B2E] focus:outline-none dark:border-slate-700 dark:bg-slate-950 dark:text-white"
                 />
               </div>
               <div className="flex justify-end gap-2 pt-2">
@@ -430,7 +430,7 @@ export function AdminStudentsPage() {
                 <button
                   type="submit"
                   disabled={formSubmitting}
-                  className="cursor-pointer rounded-lg bg-[#1E3A8A] px-4 py-2 text-sm font-semibold text-white hover:bg-[#162b69] disabled:opacity-60"
+                  className="cursor-pointer rounded-lg bg-[#0B6B2E] px-4 py-2 text-sm font-semibold text-white hover:bg-[#085022] disabled:opacity-60"
                 >
                   {formSubmitting ? 'Saving...' : 'Save Student'}
                 </button>

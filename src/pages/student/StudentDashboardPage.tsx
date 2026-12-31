@@ -105,8 +105,8 @@ export function StudentDashboardPage() {
         <section className="rounded-xl border border-slate-200 bg-white p-6 sm:p-8 dark:border-slate-800 dark:bg-slate-900">
           <div className="flex flex-col gap-6 sm:flex-row sm:items-center sm:justify-between">
             <div>
-              <p className="text-xs font-medium text-slate-500 dark:text-slate-400">
-                Greenhope University · Student Voter Portal
+              <p className="text-xs font-medium text-[#0B6B2E] dark:text-emerald-400">
+                GREEN HOPE UNIVERSITY · Student Voter Portal
               </p>
               <h1 className="mt-1.5 font-display text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl dark:text-white">
                 Welcome, {user?.full_name ?? 'Student'}
@@ -167,7 +167,7 @@ export function StudentDashboardPage() {
             </div>
             <Link
               to="/student/candidates"
-              className="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-[#1E3A8A] hover:underline dark:text-blue-400"
+              className="mt-5 inline-flex items-center gap-1.5 text-sm font-semibold text-[#1D4ED8] hover:underline dark:text-blue-400"
             >
               <Users className="h-4 w-4 shrink-0" aria-hidden="true" />
               <span>Browse Candidates</span>
@@ -188,25 +188,25 @@ export function StudentDashboardPage() {
               ) : (
                 <div className="mt-3 grid grid-cols-4 gap-2 text-center">
                   <div className="rounded-lg bg-slate-50 py-2 dark:bg-slate-800">
-                    <p className="font-mono text-xl font-semibold text-slate-900 tabular-nums dark:text-white">
+                    <p className="font-mono text-xl font-semibold text-[#0B6B2E] tabular-nums dark:text-emerald-400">
                       {String(countdown.days).padStart(2, '0')}
                     </p>
                     <p className="text-[11px] text-slate-500 dark:text-slate-400">Days</p>
                   </div>
                   <div className="rounded-lg bg-slate-50 py-2 dark:bg-slate-800">
-                    <p className="font-mono text-xl font-semibold text-slate-900 tabular-nums dark:text-white">
+                    <p className="font-mono text-xl font-semibold text-[#0B6B2E] tabular-nums dark:text-emerald-400">
                       {String(countdown.hours).padStart(2, '0')}
                     </p>
                     <p className="text-[11px] text-slate-500 dark:text-slate-400">Hrs</p>
                   </div>
                   <div className="rounded-lg bg-slate-50 py-2 dark:bg-slate-800">
-                    <p className="font-mono text-xl font-semibold text-slate-900 tabular-nums dark:text-white">
+                    <p className="font-mono text-xl font-semibold text-[#0B6B2E] tabular-nums dark:text-emerald-400">
                       {String(countdown.minutes).padStart(2, '0')}
                     </p>
                     <p className="text-[11px] text-slate-500 dark:text-slate-400">Min</p>
                   </div>
                   <div className="rounded-lg bg-slate-50 py-2 dark:bg-slate-800">
-                    <p className="font-mono text-xl font-semibold text-slate-900 tabular-nums dark:text-white">
+                    <p className="font-mono text-xl font-semibold text-[#0B6B2E] tabular-nums dark:text-emerald-400">
                       {String(countdown.seconds).padStart(2, '0')}
                     </p>
                     <p className="text-[11px] text-slate-500 dark:text-slate-400">Sec</p>
@@ -243,7 +243,7 @@ export function StudentDashboardPage() {
               className={`mt-5 inline-flex items-center justify-center gap-2 rounded-lg px-4 py-2.5 text-sm font-semibold whitespace-nowrap transition-colors ${
                 user?.has_voted
                   ? 'border border-emerald-200 bg-emerald-50 text-emerald-700 hover:bg-emerald-100 dark:border-emerald-900/60 dark:bg-emerald-950/50 dark:text-emerald-300'
-                  : 'bg-[#1E3A8A] text-white hover:bg-[#162b69] dark:bg-blue-700 dark:hover:bg-blue-600'
+                  : 'bg-[#0B6B2E] text-white hover:bg-[#085022] dark:bg-emerald-700 dark:hover:bg-emerald-600'
               }`}
             >
               <Vote className="h-4 w-4 shrink-0" aria-hidden="true" />
@@ -260,7 +260,7 @@ export function StudentDashboardPage() {
           </h2>
           <div className="mt-5 grid gap-6 md:grid-cols-2">
             <div className="flex gap-3.5">
-              <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-[#1E3A8A]/10 text-[#1E3A8A] dark:bg-blue-900/40 dark:text-blue-300">
+              <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-[#0B6B2E]/10 text-[#0B6B2E] dark:bg-emerald-900/40 dark:text-emerald-300">
                 <ShieldCheck className="h-5 w-5" aria-hidden="true" />
               </div>
               <div>
@@ -273,7 +273,7 @@ export function StudentDashboardPage() {
               </div>
             </div>
             <div className="flex gap-3.5">
-              <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-[#10B981]/10 text-[#059669] dark:bg-emerald-900/40 dark:text-emerald-300">
+              <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-[#1D4ED8]/10 text-[#1D4ED8] dark:bg-blue-900/40 dark:text-blue-300">
                 <Lock className="h-5 w-5" aria-hidden="true" />
               </div>
               <div>

@@ -1,17 +1,11 @@
 import { useState, type ReactNode } from 'react';
 import { NavLink, useNavigate } from 'react-router-dom';
-import {
-  LogOut,
-  Menu,
-  Moon,
-  ShieldCheck,
-  Sun,
-  X,
-  type LucideIcon,
-} from 'lucide-react';
+import { LogOut, Menu, Moon, Sun, X, type LucideIcon } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
 import { useTheme } from '../context/ThemeContext';
 import { GlobalFooter } from './GlobalFooter';
+
+export const GHU_LOGO_SRC = '/src/assets/images/ghu_logo_hd_1798743577969.jpg';
 
 export interface NavItem {
   label: string;
@@ -46,17 +40,23 @@ export function PortalLayout({
 
   return (
     <div className="flex min-h-screen bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100">
-      {/* Desktop Sidebar */}
-      <aside className="no-print hidden w-64 shrink-0 flex-col bg-[#1E3A8A] text-white lg:flex dark:bg-slate-900 dark:border-r dark:border-slate-800">
-        <div className="flex h-16 items-center gap-2.5 border-b border-white/10 px-6">
-          <ShieldCheck className="h-5 w-5 shrink-0 text-[#10B981]" aria-hidden="true" />
-          <span className="truncate font-display text-base font-bold tracking-tight whitespace-nowrap">
-            Codeeye System
+      {/* Desktop Sidebar — GHU Forest Green */}
+      <aside className="no-print hidden w-64 shrink-0 flex-col bg-[#0C4F24] text-white lg:flex dark:border-r dark:border-slate-800 dark:bg-slate-900">
+        <div className="flex h-16 items-center gap-2.5 border-b border-white/15 px-4">
+          <div className="flex h-9 w-9 shrink-0 items-center justify-center overflow-hidden rounded-full bg-white p-0.5 ring-1 ring-[#C9A145]/70">
+            <img
+              src={GHU_LOGO_SRC}
+              alt="Green Hope University official crest"
+              className="h-full w-full object-contain"
+            />
+          </div>
+          <span className="truncate font-display text-xs font-extrabold tracking-wide whitespace-nowrap">
+            GREEN HOPE UNIVERSITY
           </span>
         </div>
 
-        <div className="px-6 pt-5 pb-2">
-          <p className="text-xs font-medium text-blue-200 dark:text-slate-400">
+        <div className="px-5 pt-5 pb-2">
+          <p className="text-xs font-medium text-emerald-200 dark:text-slate-400">
             {portalLabel}
           </p>
         </div>
@@ -71,8 +71,8 @@ export function PortalLayout({
                 className={({ isActive }) =>
                   `flex items-center gap-3 rounded-lg px-3 py-2.5 text-sm font-medium whitespace-nowrap transition-colors ${
                     isActive
-                      ? 'bg-white/15 text-white'
-                      : 'text-blue-100 hover:bg-white/10 hover:text-white dark:text-slate-300 dark:hover:bg-slate-800'
+                      ? 'bg-white/15 text-white ring-1 ring-[#C9A145]/40'
+                      : 'text-emerald-100 hover:bg-white/10 hover:text-white dark:text-slate-300 dark:hover:bg-slate-800'
                   }`
                 }
               >
@@ -83,12 +83,12 @@ export function PortalLayout({
           })}
         </nav>
 
-        <div className="border-t border-white/10 p-4">
+        <div className="border-t border-white/15 p-4">
           <div className="mb-3 px-2">
             <p className="truncate text-sm font-semibold text-white">
               {user?.full_name ?? 'Account'}
             </p>
-            <p className="truncate font-mono text-xs text-blue-200 dark:text-slate-400 tabular-nums">
+            <p className="truncate font-mono text-xs text-emerald-200 dark:text-slate-400 tabular-nums">
               {user?.student_id ?? ''}
             </p>
           </div>
@@ -111,19 +111,25 @@ export function PortalLayout({
             onClick={() => setMobileMenuOpen(false)}
             aria-hidden="true"
           />
-          <aside className="relative flex w-72 max-w-[85vw] flex-col bg-[#1E3A8A] text-white dark:bg-slate-900">
-            <div className="flex h-16 items-center justify-between border-b border-white/10 px-5">
-              <div className="flex items-center gap-2">
-                <ShieldCheck className="h-5 w-5 text-[#10B981]" aria-hidden="true" />
-                <span className="font-display text-base font-bold tracking-tight whitespace-nowrap">
-                  Codeeye System
+          <aside className="relative flex w-72 max-w-[85vw] flex-col bg-[#0C4F24] text-white dark:bg-slate-900">
+            <div className="flex h-16 items-center justify-between border-b border-white/15 px-4">
+              <div className="flex min-w-0 items-center gap-2.5">
+                <div className="flex h-9 w-9 shrink-0 items-center justify-center overflow-hidden rounded-full bg-white p-0.5 ring-1 ring-[#C9A145]/70">
+                  <img
+                    src={GHU_LOGO_SRC}
+                    alt="Green Hope University official crest"
+                    className="h-full w-full object-contain"
+                  />
+                </div>
+                <span className="truncate font-display text-xs font-extrabold tracking-wide whitespace-nowrap">
+                  GREEN HOPE UNIVERSITY
                 </span>
               </div>
               <button
                 type="button"
                 onClick={() => setMobileMenuOpen(false)}
                 aria-label="Close navigation menu"
-                className="flex h-10 w-10 items-center justify-center rounded-lg text-blue-100 hover:bg-white/10"
+                className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg text-emerald-100 hover:bg-white/10"
               >
                 <X className="h-5 w-5" />
               </button>
@@ -141,7 +147,7 @@ export function PortalLayout({
                       `flex items-center gap-3 rounded-lg px-3 py-3 text-sm font-medium whitespace-nowrap transition-colors ${
                         isActive
                           ? 'bg-white/15 text-white'
-                          : 'text-blue-100 hover:bg-white/10 hover:text-white'
+                          : 'text-emerald-100 hover:bg-white/10 hover:text-white'
                       }`
                     }
                   >
@@ -152,9 +158,9 @@ export function PortalLayout({
               })}
             </nav>
 
-            <div className="border-t border-white/10 p-4">
+            <div className="border-t border-white/15 p-4">
               <p className="truncate px-2 text-sm font-semibold">{user?.full_name}</p>
-              <p className="mb-3 truncate px-2 font-mono text-xs text-blue-200 tabular-nums">
+              <p className="mb-3 truncate px-2 font-mono text-xs text-emerald-200 tabular-nums">
                 {user?.student_id}
               </p>
               <button

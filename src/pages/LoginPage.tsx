@@ -1,9 +1,10 @@
 import { useState, type FormEvent } from 'react';
 import { Navigate, useNavigate } from 'react-router-dom';
-import { Eye, EyeOff, Lock, Moon, ShieldCheck, Sun, User } from 'lucide-react';
+import { Eye, EyeOff, Lock, Moon, Sun, User } from 'lucide-react';
 import { useAuth } from '../context/AuthContext';
 import { useTheme } from '../context/ThemeContext';
 import { GlobalFooter } from '../components/GlobalFooter';
+import { GHU_LOGO_SRC } from '../components/PortalLayout';
 
 const CAMPUS_HERO_SRC = '/src/assets/images/greenhope_campus_hero_1798543037100.jpg';
 
@@ -52,40 +53,49 @@ export function LoginPage() {
   return (
     <div className="flex min-h-screen flex-col bg-slate-50 dark:bg-slate-950">
       <div className="grid flex-1 lg:grid-cols-12">
-        {/* Left Visual Campus Panel */}
-        <section className="relative hidden overflow-hidden bg-[#1E3A8A] lg:col-span-7 lg:flex lg:flex-col lg:justify-between">
+        {/* Left Visual Campus Panel — GHU Forest Green & Royal Blue overlay */}
+        <section className="relative hidden overflow-hidden bg-[#0C4F24] lg:col-span-7 lg:flex lg:flex-col lg:justify-between">
           {!heroError && (
             <img
               src={CAMPUS_HERO_SRC}
-              alt="Greenhope University main academic courtyard at morning light"
+              alt="Green Hope University main academic courtyard at morning light"
               referrerPolicy="no-referrer"
               onError={() => setHeroError(true)}
               className="absolute inset-0 h-full w-full object-cover"
             />
           )}
           <div
-            className="absolute inset-0 bg-gradient-to-t from-[#0f1f4d]/95 via-[#1E3A8A]/70 to-[#0f1f4d]/50"
+            className="absolute inset-0 bg-gradient-to-t from-[#073317]/95 via-[#0C4F24]/75 to-[#1E40AF]/45"
             aria-hidden="true"
           />
 
-          <div className="relative z-10 flex items-center gap-2.5 p-10 text-white">
-            <ShieldCheck className="h-6 w-6 text-[#10B981]" aria-hidden="true" />
-            <span className="font-display text-lg font-bold tracking-tight whitespace-nowrap">
-              Codeeye System
+          <div className="relative z-10 flex items-center gap-3 p-10 text-white">
+            <div className="flex h-12 w-12 shrink-0 items-center justify-center overflow-hidden rounded-full bg-white p-0.5 ring-2 ring-[#C9A145]/80">
+              <img
+                src={GHU_LOGO_SRC}
+                alt="Green Hope University crest"
+                className="h-full w-full object-contain"
+              />
+            </div>
+            <span className="font-display text-lg font-extrabold tracking-wide text-white whitespace-nowrap">
+              GREEN HOPE UNIVERSITY
             </span>
           </div>
 
-          <div className="relative z-10 max-w-xl p-10 text-white">
-            <p className="mb-3 text-sm font-medium text-emerald-300">
-              Greenhope University · 2026 General Election
+          <div className="relative z-10 max-w-2xl p-10 text-white">
+            <p className="mb-3 text-sm font-medium text-emerald-200">
+              2026 Student Union General Election
             </p>
-            <h1 className="font-display text-4xl font-bold leading-tight tracking-tight text-white xl:text-[2.75rem]">
-              Transparent campus elections built on voter privacy.
+            <h1 className="font-display text-4xl font-extrabold leading-tight tracking-tight text-white xl:text-5xl">
+              GREEN HOPE UNIVERSITY
             </h1>
-            <p className="mt-4 text-base leading-relaxed text-blue-100">
+            <p className="mt-3 font-display text-xl font-semibold text-emerald-100">
+              Transparent campus elections built on voter privacy.
+            </p>
+            <p className="mt-4 max-w-xl text-base leading-relaxed text-emerald-50/90">
               Every verified student casts one confidential ballot. Vote selections are stored separately from student identities to guarantee one person, one vote and complete ballot secrecy.
             </p>
-            <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-2 border-t border-white/20 pt-6 text-xs text-blue-100">
+            <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-2 border-t border-white/25 pt-6 text-xs text-emerald-100">
               <span>Role-protected access</span>
               <span aria-hidden="true">·</span>
               <span>Anonymous ballot storage</span>
@@ -98,12 +108,9 @@ export function LoginPage() {
         {/* Right Sign-In Column */}
         <section className="relative flex flex-col justify-between bg-white px-6 py-8 sm:px-12 lg:col-span-5 dark:bg-slate-900">
           <div className="flex items-center justify-between">
-            <div className="flex items-center gap-2 lg:invisible">
-              <ShieldCheck className="h-5 w-5 text-[#1E3A8A] dark:text-blue-400" aria-hidden="true" />
-              <span className="font-display text-base font-bold text-slate-900 dark:text-white whitespace-nowrap">
-                Codeeye System
-              </span>
-            </div>
+            <span className="text-xs font-medium text-slate-500 dark:text-slate-400">
+              Official Voting Portal
+            </span>
 
             <button
               type="button"
@@ -119,16 +126,24 @@ export function LoginPage() {
             </button>
           </div>
 
-          <div className="mx-auto my-auto w-full max-w-sm py-10">
-            <div className="mb-8">
-              <p className="text-xs font-medium text-slate-500 dark:text-slate-400">
-                Greenhope University
-              </p>
-              <h2 className="mt-1.5 font-display text-2xl font-bold tracking-tight text-slate-900 dark:text-white">
-                Sign in to vote
+          <div className="mx-auto my-auto w-full max-w-sm py-8">
+            {/* Prominent High-Res Logo + Big Clear Brand Title */}
+            <div className="mb-8 flex flex-col items-center text-center">
+              <div className="flex h-24 w-24 items-center justify-center overflow-hidden rounded-full border border-[#C9A145]/60 bg-white p-1.5 shadow-sm">
+                <img
+                  src={GHU_LOGO_SRC}
+                  alt="Green Hope University official crest logo"
+                  className="h-full w-full object-contain"
+                />
+              </div>
+              <h2 className="mt-4 font-display text-2xl font-extrabold tracking-tight text-[#0B6B2E] sm:text-3xl dark:text-emerald-400">
+                GREEN HOPE UNIVERSITY
               </h2>
+              <p className="mt-1.5 text-sm font-medium text-[#1D4ED8] dark:text-blue-400">
+                Online Voting &amp; Management Portal
+              </p>
               <p className="mt-2 text-sm text-slate-600 dark:text-slate-400">
-                Enter your registered full name and password to access your portal.
+                Enter your registered full name and password to sign in.
               </p>
             </div>
 
@@ -162,7 +177,7 @@ export function LoginPage() {
                     value={fullName}
                     onChange={(e) => setFullName(e.target.value)}
                     placeholder="Enter your exact full name"
-                    className="h-11 w-full rounded-lg border border-slate-300 bg-white pr-4 pl-10 text-sm text-slate-900 placeholder:text-slate-400 transition-colors focus:border-[#1E3A8A] focus:outline-none focus:ring-2 focus:ring-[#1E3A8A]/20 dark:border-slate-700 dark:bg-slate-950 dark:text-white dark:placeholder:text-slate-500 dark:focus:border-blue-500"
+                    className="h-11 w-full rounded-lg border border-slate-300 bg-white pr-4 pl-10 text-sm text-slate-900 placeholder:text-slate-400 transition-colors focus:border-[#0B6B2E] focus:outline-none focus:ring-2 focus:ring-[#0B6B2E]/20 dark:border-slate-700 dark:bg-slate-950 dark:text-white dark:placeholder:text-slate-500 dark:focus:border-emerald-500"
                   />
                 </div>
               </div>
@@ -187,7 +202,7 @@ export function LoginPage() {
                     value={password}
                     onChange={(e) => setPassword(e.target.value)}
                     placeholder="Enter your password"
-                    className="h-11 w-full rounded-lg border border-slate-300 bg-white pr-11 pl-10 text-sm text-slate-900 placeholder:text-slate-400 transition-colors focus:border-[#1E3A8A] focus:outline-none focus:ring-2 focus:ring-[#1E3A8A]/20 dark:border-slate-700 dark:bg-slate-950 dark:text-white dark:placeholder:text-slate-500 dark:focus:border-blue-500"
+                    className="h-11 w-full rounded-lg border border-slate-300 bg-white pr-11 pl-10 text-sm text-slate-900 placeholder:text-slate-400 transition-colors focus:border-[#0B6B2E] focus:outline-none focus:ring-2 focus:ring-[#0B6B2E]/20 dark:border-slate-700 dark:bg-slate-950 dark:text-white dark:placeholder:text-slate-500 dark:focus:border-emerald-500"
                   />
                   <button
                     type="button"
@@ -207,14 +222,14 @@ export function LoginPage() {
               <button
                 type="submit"
                 disabled={submitting}
-                className="flex h-11 w-full cursor-pointer items-center justify-center rounded-lg bg-[#1E3A8A] px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-[#162b69] disabled:cursor-not-allowed disabled:opacity-60 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1E3A8A] dark:bg-blue-700 dark:hover:bg-blue-600"
+                className="flex h-11 w-full cursor-pointer items-center justify-center rounded-lg bg-[#0B6B2E] px-4 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-[#085022] disabled:cursor-not-allowed disabled:opacity-60 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0B6B2E] dark:bg-emerald-700 dark:hover:bg-emerald-600"
               >
                 {submitting ? 'Signing in...' : 'Sign In'}
               </button>
             </form>
 
             <p className="mt-6 text-center text-xs leading-relaxed text-slate-500 dark:text-slate-400">
-              Only authorized Greenhope University accounts may access this system. Contact the Electoral Commission if you need assistance.
+              Only authorized Green Hope University accounts may access this system. Contact the Electoral Commission if you need assistance.
             </p>
           </div>
 

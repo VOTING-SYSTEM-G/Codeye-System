@@ -1,6 +1,6 @@
-# Codeeye System — Greenhope University
+# GREEN HOPE UNIVERSITY — Student Online Voting & Management System
 
-Student Online Voting & Management System built with **React (Vite)**, **TypeScript**, **Tailwind CSS v4**, and **Supabase** (PostgreSQL, Auth, Storage).
+Official online voting and election management platform for **Green Hope University**, built with **React (Vite)**, **TypeScript**, **Tailwind CSS v4**, and **Supabase** (PostgreSQL, Auth, Storage).
 
 ## Security Highlights
 
@@ -20,7 +20,7 @@ Student Online Voting & Management System built with **React (Vite)**, **TypeScr
 | Sayidali mahamed abukar | `sayidali.mahamed@greenhope.edu` | `student` |
 | Dhaqane ahmed husein | `dhaqane.ahmed@greenhope.edu` | `student` |
 
-## Setup & Deployment (GitHub → Vercel)
+## Setup & Deployment (GitHub → Netlify)
 
 ### 1. Configure Supabase
 1. Create the 5 authorized user accounts in **Supabase Dashboard → Authentication → Users** using the emails above.
@@ -34,14 +34,17 @@ cp .env.example .env
 npm run dev
 ```
 
-### 3. Deploy to Vercel via GitHub
+### 3. Deploy to Netlify via GitHub
 1. Push this repository to GitHub (`.env` files are already ignored in `.gitignore`).
-2. Import the GitHub repository in **Vercel → Add New → Project**.
-3. Add the following **Environment Variables** in Vercel before deploying:
+2. Log in to **Netlify** → **Add new site** → **Import an existing project** → choose your GitHub repository.
+3. Build settings are auto-detected from `netlify.toml`:
+   - **Build command:** `npm run build`
+   - **Publish directory:** `dist`
+4. Open **Site configuration → Environment variables** and add:
    - `VITE_SUPABASE_URL`
    - `VITE_SUPABASE_ANON_KEY`
-4. Build command: `npm run build` · Output directory: `dist` (SPA fallback routing is pre-configured in `vercel.json`).
+5. Trigger a deploy (SPA routing is pre-configured via both `netlify.toml` and `public/_redirects`).
 
 ---
 
-© 2026 Greenhope University. All rights reserved.
+© 2026 Green Hope University. All rights reserved.

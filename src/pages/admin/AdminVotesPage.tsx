@@ -130,7 +130,7 @@ export function AdminVotesPage() {
       }
     }
     downloadCsvFile(
-      `codeeye-official-results-${new Date().toISOString().slice(0, 10)}.csv`,
+      `green-hope-university-official-results-${new Date().toISOString().slice(0, 10)}.csv`,
       ['Position', 'Candidate', 'Faculty', 'Votes', 'Share'],
       rows
     );
@@ -166,7 +166,7 @@ export function AdminVotesPage() {
             <button
               type="button"
               onClick={handleExportResultsCsv}
-              className="inline-flex cursor-pointer items-center gap-2 rounded-lg bg-[#1E3A8A] px-4 py-2 text-sm font-semibold text-white whitespace-nowrap hover:bg-[#162b69] dark:bg-blue-700 dark:hover:bg-blue-600"
+              className="inline-flex cursor-pointer items-center gap-2 rounded-lg bg-[#0B6B2E] px-4 py-2 text-sm font-semibold text-white whitespace-nowrap hover:bg-[#085022] dark:bg-emerald-700 dark:hover:bg-emerald-600"
             >
               <Download className="h-4 w-4 shrink-0" aria-hidden="true" />
               <span>Export Results CSV</span>
@@ -213,7 +213,7 @@ export function AdminVotesPage() {
                           ? 'bg-[#10B981] text-white'
                           : option.value === 'closed'
                           ? 'bg-[#EF4444] text-white'
-                          : 'bg-[#1E3A8A] text-white'
+                          : 'bg-[#0B6B2E] text-white'
                         : 'text-slate-600 hover:bg-white hover:text-slate-900 dark:text-slate-300 dark:hover:bg-slate-900'
                     }`}
                   >
@@ -237,7 +237,7 @@ export function AdminVotesPage() {
                 required
                 value={titleInput}
                 onChange={(e) => setTitleInput(e.target.value)}
-                className="h-10 w-full rounded-lg border border-slate-300 bg-white px-3 text-sm text-slate-900 focus:border-[#1E3A8A] focus:outline-none dark:border-slate-700 dark:bg-slate-950 dark:text-white"
+                className="h-10 w-full rounded-lg border border-slate-300 bg-white px-3 text-sm text-slate-900 focus:border-[#0B6B2E] focus:outline-none dark:border-slate-700 dark:bg-slate-950 dark:text-white"
               />
             </div>
             <div>
@@ -250,12 +250,12 @@ export function AdminVotesPage() {
                   required
                   value={deadlineInput}
                   onChange={(e) => setDeadlineInput(e.target.value)}
-                  className="h-10 min-w-0 flex-1 rounded-lg border border-slate-300 bg-white px-3 font-mono text-xs text-slate-900 focus:border-[#1E3A8A] focus:outline-none dark:border-slate-700 dark:bg-slate-950 dark:text-white"
+                  className="h-10 min-w-0 flex-1 rounded-lg border border-slate-300 bg-white px-3 font-mono text-xs text-slate-900 focus:border-[#0B6B2E] focus:outline-none dark:border-slate-700 dark:bg-slate-950 dark:text-white"
                 />
                 <button
                   type="submit"
                   disabled={saving}
-                  className="shrink-0 cursor-pointer rounded-lg bg-[#1E3A8A] px-3.5 py-2 text-xs font-semibold text-white hover:bg-[#162b69] disabled:opacity-60"
+                  className="shrink-0 cursor-pointer rounded-lg bg-[#0B6B2E] px-3.5 py-2 text-xs font-semibold text-white hover:bg-[#085022] disabled:opacity-60"
                 >
                   Save
                 </button>
@@ -345,7 +345,7 @@ export function AdminVotesPage() {
                       <td className="px-5 py-3 font-medium text-slate-900 whitespace-nowrap dark:text-white">
                         {log.actor_name}
                       </td>
-                      <td className="px-5 py-3 font-mono text-xs font-semibold text-[#1E3A8A] whitespace-nowrap dark:text-blue-400">
+                      <td className="px-5 py-3 font-mono text-xs font-semibold text-[#1D4ED8] whitespace-nowrap dark:text-blue-400">
                         {log.action}
                       </td>
                       <td className="px-5 py-3 text-xs text-slate-600 dark:text-slate-400">

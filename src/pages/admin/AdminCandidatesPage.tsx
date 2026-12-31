@@ -166,7 +166,7 @@ export function AdminCandidatesPage() {
           <button
             type="button"
             onClick={openCreateModal}
-            className="inline-flex cursor-pointer items-center gap-2 rounded-lg bg-[#1E3A8A] px-4 py-2 text-sm font-semibold text-white whitespace-nowrap hover:bg-[#162b69] dark:bg-blue-700 dark:hover:bg-blue-600"
+            className="inline-flex cursor-pointer items-center gap-2 rounded-lg bg-[#0B6B2E] px-4 py-2 text-sm font-semibold text-white whitespace-nowrap hover:bg-[#085022] dark:bg-emerald-700 dark:hover:bg-emerald-600"
           >
             <Plus className="h-4 w-4 shrink-0" aria-hidden="true" />
             <span>Add Candidate</span>
@@ -320,7 +320,7 @@ export function AdminCandidatesPage() {
                     required
                     value={fullName}
                     onChange={(e) => setFullName(e.target.value)}
-                    className="h-10 w-full rounded-lg border border-slate-300 bg-white px-3 text-sm text-slate-900 focus:border-[#1E3A8A] focus:outline-none dark:border-slate-700 dark:bg-slate-950 dark:text-white"
+                    className="h-10 w-full rounded-lg border border-slate-300 bg-white px-3 text-sm text-slate-900 focus:border-[#0B6B2E] focus:outline-none dark:border-slate-700 dark:bg-slate-950 dark:text-white"
                   />
                 </div>
                 <div>
@@ -333,7 +333,7 @@ export function AdminCandidatesPage() {
                     value={faculty}
                     onChange={(e) => setFaculty(e.target.value)}
                     placeholder="Computer Science & IT"
-                    className="h-10 w-full rounded-lg border border-slate-300 bg-white px-3 text-sm text-slate-900 focus:border-[#1E3A8A] focus:outline-none dark:border-slate-700 dark:bg-slate-950 dark:text-white"
+                    className="h-10 w-full rounded-lg border border-slate-300 bg-white px-3 text-sm text-slate-900 focus:border-[#0B6B2E] focus:outline-none dark:border-slate-700 dark:bg-slate-950 dark:text-white"
                   />
                 </div>
               </div>
@@ -345,7 +345,7 @@ export function AdminCandidatesPage() {
                 <select
                   value={positionId}
                   onChange={(e) => setPositionId(e.target.value)}
-                  className="h-10 w-full rounded-lg border border-slate-300 bg-white px-3 text-sm text-slate-900 focus:border-[#1E3A8A] focus:outline-none dark:border-slate-700 dark:bg-slate-950 dark:text-white"
+                  className="h-10 w-full rounded-lg border border-slate-300 bg-white px-3 text-sm text-slate-900 focus:border-[#0B6B2E] focus:outline-none dark:border-slate-700 dark:bg-slate-950 dark:text-white"
                 >
                   {positions.map((pos) => (
                     <option key={pos.id} value={pos.id}>
@@ -364,8 +364,8 @@ export function AdminCandidatesPage() {
                   rows={4}
                   value={manifesto}
                   onChange={(e) => setManifesto(e.target.value)}
-                  placeholder="Describe the candidate's platform and priorities for Greenhope University..."
-                  className="w-full rounded-lg border border-slate-300 bg-white p-3 text-sm text-slate-900 focus:border-[#1E3A8A] focus:outline-none dark:border-slate-700 dark:bg-slate-950 dark:text-white"
+                  placeholder="Describe the candidate's platform and priorities for Green Hope University..."
+                  className="w-full rounded-lg border border-slate-300 bg-white p-3 text-sm text-slate-900 focus:border-[#0B6B2E] focus:outline-none dark:border-slate-700 dark:bg-slate-950 dark:text-white"
                 />
               </div>
 
@@ -380,7 +380,7 @@ export function AdminCandidatesPage() {
                 <button
                   type="submit"
                   disabled={submitting}
-                  className="cursor-pointer rounded-lg bg-[#1E3A8A] px-4 py-2 text-sm font-semibold text-white hover:bg-[#162b69] disabled:opacity-60"
+                  className="cursor-pointer rounded-lg bg-[#0B6B2E] px-4 py-2 text-sm font-semibold text-white hover:bg-[#085022] disabled:opacity-60"
                 >
                   {submitting ? 'Saving...' : 'Save Candidate'}
                 </button>
